@@ -1,1 +1,0 @@
-# Omat C++ kokeiut
